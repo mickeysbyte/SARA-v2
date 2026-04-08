@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+bin/
+lib/
+lib64
+include/
+pyvenv.cfg
+
+# SARA runtime data (NEVER commit personal memory)
+workspace/MEMORY.md
+workspace/USER.md
+workspace/memory/
+history.json
+server.log
+
+# OS
+.DS_Store
+*.swp
+*.swo
+
+# Secrets
+.env
+*.key
